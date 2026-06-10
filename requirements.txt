@@ -1,0 +1,12 @@
+# TRAM uses Python standard library only — no external packages required.
+# Python 3.7+ is recommended.
+#
+# Optional external tools (not Python packages):
+#   john (John the Ripper) — for PDF cracking
+#     Install: sudo apt install john
+#
+#   hashcat — alternative GPU-accelerated cracking
+#     Install: sudo apt install hashcat
+#
+#   pdf2john — extract PDF hashes for john
+#     Included with John the Ripper (Jumbo edition)
